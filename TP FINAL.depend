@@ -1,0 +1,310 @@
+# depslib dependency file v1.0
+1718654207 source:c:\users\maria del carmen\documents\facultad\programacion 1\segundo parcial\tp final\tp final\libreria.archivos.c
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+
+1718654207 c:\users\maria del carmen\documents\facultad\programacion 1\segundo parcial\tp final\tp final\libreria.archivos.h
+	<stdio.h>
+	<stdlib.h>
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+
+1718688953 source:c:\users\maria del carmen\documents\facultad\programacion 1\segundo parcial\tp final\tp final\libreria.menus.c
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+
+1718654207 c:\users\maria del carmen\documents\facultad\programacion 1\segundo parcial\tp final\tp final\libreria.menus.h
+
+1718660439 c:\users\maria del carmen\documents\facultad\programacion 1\segundo parcial\tp final\tp final\libreria.estructuras.h
+
+1718678655 c:\users\maria del carmen\documents\facultad\programacion 1\segundo parcial\tp final\tp final\funciones.menu.cliente.h
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+
+1718677479 c:\users\maria del carmen\documents\facultad\programacion 1\segundo parcial\tp final\tp final\funciones.menu.usuario.h
+	"libreria.archivos.h"
+	"libreria.estructuras.h"
+	"libreria.menus.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+
+1718689086 source:c:\users\maria del carmen\documents\facultad\programacion 1\segundo parcial\tp final\tp final\funciones.menu.cliente.c
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+	<string.h>
+
+1718654207 source:c:\users\maria del carmen\documents\facultad\programacion 1\segundo parcial\tp final\tp final\libreria.estructuras.c
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+
+1718688754 source:c:\users\maria del carmen\documents\facultad\programacion 1\segundo parcial\tp final\tp final\funciones.menu.usuario.c
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+
+1718655712 source:c:\users\maria del carmen\documents\facultad\programacion 1\segundo parcial\tp final\tp final\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<conio.h>
+	<time.h>
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+
+1718736119 source:c:\users\maria del carmen\documents\facultad\funciones.menu.cliente.c
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+	<string.h>
+
+1718654208 c:\users\maria del carmen\documents\facultad\libreria.archivos.h
+	<stdio.h>
+	<stdlib.h>
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+
+1718654208 c:\users\maria del carmen\documents\facultad\libreria.menus.h
+
+1718660440 c:\users\maria del carmen\documents\facultad\libreria.estructuras.h
+
+1718735441 c:\users\maria del carmen\documents\facultad\funciones.menu.cliente.h
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+
+1718736051 c:\users\maria del carmen\documents\facultad\funciones.menu.usuario.h
+	"libreria.archivos.h"
+	"libreria.estructuras.h"
+	"libreria.menus.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+
+1718734691 source:c:\users\maria del carmen\documents\facultad\funciones.menu.usuario.c
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+	<conio.h>
+	<string.h>
+
+1718654208 source:c:\users\maria del carmen\documents\facultad\libreria.archivos.c
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+
+1718654208 source:c:\users\maria del carmen\documents\facultad\libreria.estructuras.c
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+
+1718736653 source:c:\users\maria del carmen\documents\facultad\libreria.menus.c
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+	<conio.h>
+
+1718735562 source:c:\users\maria del carmen\documents\facultad\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<conio.h>
+	<time.h>
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+
+1718997822 source:c:\users\moyan\onedrive\escritorio\programa 1\funciones.menu.cliente.c
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+	<string.h>
+
+1718654208 c:\users\moyan\onedrive\escritorio\programa 1\libreria.archivos.h
+	<stdio.h>
+	<stdlib.h>
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+
+1718654208 c:\users\moyan\onedrive\escritorio\programa 1\libreria.menus.h
+
+1718660440 c:\users\moyan\onedrive\escritorio\programa 1\libreria.estructuras.h
+
+1718928239 c:\users\moyan\onedrive\escritorio\programa 1\funciones.menu.cliente.h
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+
+1718932627 c:\users\moyan\onedrive\escritorio\programa 1\funciones.menu.usuario.h
+	"libreria.archivos.h"
+	"libreria.estructuras.h"
+	"libreria.menus.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+
+1718997822 source:c:\users\moyan\onedrive\escritorio\programa 1\funciones.menu.usuario.c
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+	<conio.h>
+	<string.h>
+
+1718654208 source:c:\users\moyan\onedrive\escritorio\programa 1\libreria.archivos.c
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+
+1718654208 source:c:\users\moyan\onedrive\escritorio\programa 1\libreria.estructuras.c
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+
+1718735564 source:c:\users\moyan\onedrive\escritorio\programa 1\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<conio.h>
+	<time.h>
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+
+1718997362 source:c:\users\moyan\onedrive\escritorio\programa 1\libreria.menus.c
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+	<conio.h>
+
+1719328010 source:c:\users\maria del carmen\documents\ultimoooooo fer\funciones.menu.cliente.c
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+	<string.h>
+
+1719195442 c:\users\maria del carmen\documents\ultimoooooo fer\libreria.archivos.h
+	<stdio.h>
+	<stdlib.h>
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+
+1719102340 c:\users\maria del carmen\documents\ultimoooooo fer\libreria.menus.h
+
+1719101627 c:\users\maria del carmen\documents\ultimoooooo fer\libreria.estructuras.h
+
+1719330353 c:\users\maria del carmen\documents\ultimoooooo fer\funciones.menu.cliente.h
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+
+1719330385 c:\users\maria del carmen\documents\ultimoooooo fer\funciones.menu.usuario.h
+	"libreria.archivos.h"
+	"libreria.estructuras.h"
+	"libreria.menus.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+
+1719330583 source:c:\users\maria del carmen\documents\ultimoooooo fer\funciones.menu.usuario.c
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+	<conio.h>
+	<string.h>
+
+1718654208 source:c:\users\maria del carmen\documents\ultimoooooo fer\libreria.archivos.c
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+
+1718654208 source:c:\users\maria del carmen\documents\ultimoooooo fer\libreria.estructuras.c
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+
+1719330420 source:c:\users\maria del carmen\documents\ultimoooooo fer\libreria.menus.c
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+	<conio.h>
+
+1719337987 source:c:\users\maria del carmen\documents\ultimoooooo fer\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<conio.h>
+	<time.h>
+	"libreria.archivos.h"
+	"libreria.menus.h"
+	"libreria.estructuras.h"
+	"funciones.menu.cliente.h"
+	"funciones.menu.usuario.h"
+

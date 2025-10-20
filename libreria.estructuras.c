@@ -1,0 +1,5 @@
+#include "libreria.archivos.h"
+#include "libreria.menus.h"
+#include "libreria.estructuras.h"
+#include "funciones.menu.cliente.h"
+#include "funciones.menu.usuario.h"
